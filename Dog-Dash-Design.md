@@ -44,5 +44,5 @@ With a lot of big ideas thrown around, it was time to make some big decisions. W
 To clearly define our team member roles, we took a poll and met together to hash out details. These roles are not concrete since we are such a small team, but are instead more of a definition of our areas of specialty.
 
 ### Design Artifacts
-Even before we wrote our first lines of code, we had a lot of design work to show off. In addition to all of the research and decisions presented here, we also have a lot of brainstorming and ideation here in our [Figma project](https://www.figma.com/file/ZG49IwiAcIVQCbo1dz5soe/SFML-game-design?node-id=29%3A103). Note: there are multiple pages accessible in the left sidebar on Figma.
+Even before we wrote our first lines of code, we had a lot of design work to show off. In addition to all of the research and decisions presented here, we also have a lot of brainstorming and ideation here in our [Figma project](https://www.figma.com/file/ZG49IwiAcIVQCbo1dz5soe/SFML-game-design?node-id=0%3A1). Note: there are multiple pages accessible in the left sidebar on Figma.
 
